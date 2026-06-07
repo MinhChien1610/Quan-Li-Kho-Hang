@@ -1,0 +1,6 @@
+.vs/
+bin/
+obj/
+pakages/
+.*user
+.*suo
